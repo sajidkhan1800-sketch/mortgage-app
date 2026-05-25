@@ -1,0 +1,9 @@
+{
+  "name": "mortgage-calculator-app",
+  "version": "1.0.0",
+  "description": "Mortgage calculator - React + Vite static site",
+  "scripts": {
+    "build": "cd frontend && npm install && npm run build",
+    "start": "cd frontend && npx serve dist -l $PORT"
+  }
+}

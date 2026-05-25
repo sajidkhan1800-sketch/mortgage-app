@@ -1,0 +1,48 @@
+/* ─── Google Fonts already loaded via index.html ─── */
+:root {
+  /* Palette — warm ivory + deep navy + gold accent */
+  --cream:       #faf8f4;
+  --ivory:       #f4f1eb;
+  --parchment:   #ede9df;
+  --navy-900:    #0d1b2a;
+  --navy-700:    #1b3054;
+  --navy-500:    #2e5090;
+  --navy-300:    #5b7bb8;
+  --navy-100:    #dde5f5;
+  --gold:        #c8922a;
+  --gold-light:  #f5e6cc;
+  --gold-pale:   #fdf6e9;
+  --teal:        #1a7f73;
+  --teal-light:  #d0eeeb;
+  --coral:       #c94a3f;
+  --coral-light: #fce8e6;
+  --text-primary:   #0d1b2a;
+  --text-secondary: #4a5568;
+  --text-muted:     #8896a8;
+  --border:      #ddd8ce;
+  --border-light:#eee9df;
+  --shadow-xs:   0 1px 3px rgba(13,27,42,.06);
+  --shadow-sm:   0 2px 10px rgba(13,27,42,.08);
+  --shadow-md:   0 8px 32px rgba(13,27,42,.10);
+  --shadow-lg:   0 20px 60px rgba(13,27,42,.13);
+  --r:           10px;
+  --r-lg:        18px;
+  --r-xl:        24px;
+}
+
+*,*::before,*::after { box-sizing:border-box; margin:0; padding:0; }
+html { font-size:16px; scroll-behavior:smooth; }
+body {
+  font-family: 'Outfit', sans-serif;
+  background: var(--cream);
+  color: var(--text-primary);
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+}
+input,select,button { font-family: inherit; }
+a { text-decoration: none; color: inherit; }
+
+/* Scrollbar */
+::-webkit-scrollbar { width:6px; }
+::-webkit-scrollbar-track { background: var(--ivory); }
+::-webkit-scrollbar-thumb { background: var(--parchment); border-radius:3px; }
